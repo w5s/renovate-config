@@ -59,7 +59,7 @@
     "markdown-magic-subpackage-list": "2.1.0",
     "renovate": "44.263.6",
     "typescript": "6.0.3",
-    "vitest": "5.1.1"
+    "vitest": "5.1.2"
   },
   "packageManager": "pnpm@12.23.0",
   "engines": {
