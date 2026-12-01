@@ -16,6 +16,11 @@
       "minimumReleaseAge": "7 days"
     },
     {
+      "description": "Skip minimumReleaseAge for digest updates. A digest update has no release timestamp, so renovate/stability-days stays pending and automerge never finishes.",
+      "matchUpdateTypes": ["digest", "pinDigest"],
+      "minimumReleaseAge": null
+    },
+    {
       "matchPackageNames": ["@w5s/*"],
       "minimumReleaseAge": null
     }

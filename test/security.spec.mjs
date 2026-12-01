@@ -10,6 +10,13 @@ const base = JSON.parse(readFileSync(new URL('../_base.json', import.meta.url), 
 const security = JSON.parse(readFileSync(new URL('../preset/security.json', import.meta.url), 'utf8'));
 
 describe('minimum release age', () => {
+  test('exempts digest updates', () => {
+    const rule = security.packageRules.find((candidate) => candidate.matchUpdateTypes?.includes('digest'));
+
+    expect(rule.matchUpdateTypes).toEqual(['digest', 'pinDigest']);
+    expect(rule.minimumReleaseAge).toBeNull();
+  });
+
   test('exempts lockfile maintenance without exempting dependency updates', async () => {
     const config = mergeChildConfig(mergeChildConfig(getConfig(), security), base);
     config.semanticCommits = 'disabled';

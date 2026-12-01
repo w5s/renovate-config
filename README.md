@@ -36,6 +36,8 @@ Lock file maintenance is exempt from Renovate's minimum release age check becaus
 the package manager regenerates the lockfile without providing Renovate release
 timestamps for each update. Configure a minimum release age in your package
 manager as well if you want to protect lockfile and transitive dependency updates.
+Digest updates (pinned GitHub Actions, Docker images) are exempt for the same
+reason: a digest has no release timestamp, so the check would stay pending forever.
 The usual Renovate release age rules still apply to regular dependency updates.
 See [Renovate's minimum release age documentation](https://docs.renovatebot.com/key-concepts/minimum-release-age/)
 for package manager support.
