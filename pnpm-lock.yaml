@@ -205,8 +205,8 @@ importers:
         specifier: 3.32.1
         version: 3.32.1(@commitlint/cli@21.2.4(conventional-commits-parser@7.1.4)(typescript@6.0.3))
       '@w5s/cspell-config':
-        specifier: 3.33.0
-        version: 3.33.0(cspell@10.5.2)
+        specifier: 3.34.0
+        version: 3.34.0(cspell@10.5.2)
       '@w5s/eslint-config':
         specifier: 7.2.0
         version: 7.2.0(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(prettier@3.10.1)(supports-color@7.2.0)(typescript@6.0.3)(vitest@5.1.2(@opentelemetry/api@1.10.0)(@types/node@25.9.12)(vite@8.4.0(@types/node@25.9.12)(jiti@2.7.0)(yaml@2.9.1)))
@@ -1695,8 +1695,8 @@ packages:
     resolution: {integrity: sha512-GvccFFOWyW2NIetlv2tlc6RSHswH+OJF2tr2QeRo/fVkY18R5LhCKF9dLW9Myzmi2AJ8j+uC557FSdk1XfJp4g==}
     engines: {node: '>=22.0.0'}
 
-  '@w5s/cspell-config@3.33.0':
-    resolution: {integrity: sha512-hEVh100fuxvv19nSBlVB3T23FuUFcjyR5PTr9cUCxr9hGwDav46zR5Dlywitxj965Kz/ofRftDLAop7jJSwedg==}
+  '@w5s/cspell-config@3.34.0':
+    resolution: {integrity: sha512-i+3SV10dfHfNhwLvu0CcSemmUrJMCwpHCJPnCzQsHXasxUwvWpf+Kf0cmk3ZY+6/69Nob250REzlB1YQoYV2vA==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       cspell: ^6.0.0 || ^7.0.0 || ^8.0.0 || ^9.0.0 || ^10.0.0
@@ -7016,7 +7016,7 @@ snapshots:
       emoji-regex: 11.0.0
       gitmojis: 3.15.0
 
-  '@w5s/cspell-config@3.33.0(cspell@10.5.2)':
+  '@w5s/cspell-config@3.34.0(cspell@10.5.2)':
     dependencies:
       '@cspell/cspell-bundled-dicts': 10.6.0
     optionalDependencies:
