@@ -10,6 +10,7 @@
     "**/test/**",
     "**/tests/**",
     "**/__fixtures__/**",
+    "**/.make/**",
     "**/.modules/**",
     "android/**",
     "ios/**"
