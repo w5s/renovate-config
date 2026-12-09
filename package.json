@@ -46,7 +46,7 @@
   "devDependencies": {
     "@commitlint/cli": "21.3.0",
     "@types/node": "25.9.12",
-    "@w5s/commitlint-config": "3.33.0",
+    "@w5s/commitlint-config": "3.33.1",
     "@w5s/cspell-config": "3.34.0",
     "@w5s/eslint-config": "7.3.0",
     "@w5s/lefthook-config": "1.8.0",
