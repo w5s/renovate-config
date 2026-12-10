@@ -211,8 +211,8 @@ importers:
         specifier: 7.3.2
         version: 7.3.2(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(prettier@3.10.1)(supports-color@7.2.0)(typescript@6.0.3)(vitest@5.1.2(@opentelemetry/api@1.10.0)(@types/node@25.9.12)(vite@8.4.1(@types/node@25.9.12)(jiti@2.7.0)(yaml@2.9.1)))
       '@w5s/lefthook-config':
-        specifier: 1.8.0
-        version: 1.8.0(@commitlint/cli@21.3.0(conventional-commits-parser@7.1.4)(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(lefthook@2.3.1)(prettier@3.10.1)
+        specifier: 1.8.1
+        version: 1.8.1(@commitlint/cli@21.3.0(conventional-commits-parser@7.1.4)(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(lefthook@2.3.1)(prettier@3.10.1)
       '@w5s/tsconfig':
         specifier: 3.2.1
         version: 3.2.1(typescript@6.0.3)
@@ -1696,8 +1696,8 @@ packages:
       typescript:
         optional: true
 
-  '@w5s/lefthook-config@1.8.0':
-    resolution: {integrity: sha512-uVxaRt+zw5BeayNzUv/h9l6G+C0/DlicQOQD1U7hfYzpzMf896Lnkl2cdqbzBBYPX0fM7vhIHB6OKnh7XPkg4w==}
+  '@w5s/lefthook-config@1.8.1':
+    resolution: {integrity: sha512-H4p56BZoIbcpw7f0Ey04iWVJFXNUiOCNsAi+Zr+8qkluJ2nHpIokYATerY3vBGa6i2/8po7XKW0TaTsQhE2HNQ==}
     engines: {node: '>=22.0.0'}
     peerDependencies:
       '@commitlint/cli': ^16.0.0 || ^17.0.0 || ^18.0.0 || ^19.0.0 || ^20.0.0 || ^21.0.0
@@ -6927,7 +6927,7 @@ snapshots:
       - ts-declaration-location
       - vitest
 
-  '@w5s/lefthook-config@1.8.0(@commitlint/cli@21.3.0(conventional-commits-parser@7.1.4)(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(lefthook@2.3.1)(prettier@3.10.1)':
+  '@w5s/lefthook-config@1.8.1(@commitlint/cli@21.3.0(conventional-commits-parser@7.1.4)(typescript@6.0.3))(eslint@10.16.0(jiti@2.7.0)(supports-color@7.2.0))(lefthook@2.3.1)(prettier@3.10.1)':
     optionalDependencies:
       '@commitlint/cli': 21.3.0(conventional-commits-parser@7.1.4)(typescript@6.0.3)
       eslint: 10.16.0(jiti@2.7.0)(supports-color@7.2.0)
