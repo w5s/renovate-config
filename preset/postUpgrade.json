@@ -1,0 +1,29 @@
+{
+  "$schema": "https://docs.renovatebot.com/renovate-schema.json",
+  "description": "Post upgrade tasks",
+  "packageRules": [
+    {
+      "description": "When skills-npm or @w5s/agent-config is upgraded and skills-npm-lock.json exists at the repo root, re-sync skills so the lock and .agents/skills links match the new package versions.",
+      "matchManagers": ["npm"],
+      "matchPackageNames": ["skills-npm", "@w5s/agent-config"],
+      "postUpgradeTasks": {
+        "commands": [
+          "if [ -f skills-npm-lock.json ]; then npx skills-npm --force --yes; fi",
+          "if [ -f skills-lock.json ]; then npx skills --force --yes; fi"
+        ],
+        "fileFilters": ["skills-npm-lock.json", "skills-lock.json", ".agents/skills/**"],
+        "executionMode": "update"
+      }
+    },
+    {
+      "matchPackageNames": ["*"],
+      "postUpgradeTasks": {
+        "commands": [
+          "for f in .renovate/post-upgrade*; do if [ -f \"$f\" ] && [ -x \"$f\" ]; then \"$f\" || exit 1; fi; done"
+        ],
+        "dataFileTemplate": "{{{toJSON upgrades}}}",
+        "executionMode": "branch"
+      }
+    }
+  ]
+}
