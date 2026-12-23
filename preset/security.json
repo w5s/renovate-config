@@ -9,7 +9,7 @@
   "lockFileMaintenance": {
     "minimumReleaseAge": null
   },
-  "minimumReleaseAge": "2 days",
+  "minimumReleaseAge": "7 days",
   "packageRules": [
     {
       "matchUpdateTypes": ["major"],
