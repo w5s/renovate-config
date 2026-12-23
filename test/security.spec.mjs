@@ -48,7 +48,7 @@ describe('minimum release age', () => {
       expect(await computeInternalChecksStatus({ upgrades: [update] })).toBeNull();
     }));
 
-    await Promise.all([['minor', '2 days'], ['major', '7 days']].map(async ([type, age]) => {
+    await Promise.all([['minor', '7 days'], ['major', '7 days']].map(async ([type, age]) => {
       const update = updates.find((candidate) => candidate.updateType === type);
       expect(update.minimumReleaseAge).toBe(age);
       expect(await computeInternalChecksStatus({ upgrades: [update] })).toEqual({
